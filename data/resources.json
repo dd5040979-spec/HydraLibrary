@@ -1,0 +1,436 @@
+{
+    "sources": [
+        {
+            "title": "AtopGames",
+            "description": "Unaltered pre-installed games sourced from multiple trustworthy names in the community.",
+            "url": "https://hydralinks.pages.dev/sources/atop-games.json",
+            "gamesCount": "1046",
+            "status": [
+                "Trusted"
+            ],
+            "addedDate": "2024-12-29"
+        },
+        {
+            "title": "SteamRip [DIRECT DOWNLOAD / NO TORRENT]",
+            "description": "Pre-installed games, uncompressed, and sourced reliably.",
+            "url": "https://hydralinks.pages.dev/sources/steamrip.json",
+            "gamesCount": "1045",
+            "status": [
+                "Trusted"
+            ],
+            "addedDate": "2024-12-29"
+        },
+        {
+            "title": "DODI",
+            "description": "Renowned brand in pirated video games, this repacker is among the finest in the field",
+            "url": "https://hydralinks.pages.dev/sources/dodi.json",
+            "gamesCount": "2957",
+            "status": [
+                "Trusted"
+            ],
+            "addedDate": "2024-12-29"
+        },
+        {
+            "title": "Empress",
+            "description": "For games cracked by EMPRESS.",
+            "url": "https://hydralinks.pages.dev/sources/empress.json",
+            "gamesCount": "40",
+            "status": [
+                "Abandoned",
+                "Trusted"
+            ],
+            "addedDate": "2024-12-29"
+        },
+        {
+            "title": "FitGirl",
+            "description": "Home archivist to web's top game repacker: the ultimate source for trustworthy games.",
+            "url": "https://hydralinks.pages.dev/sources/fitgirl.json",
+            "gamesCount": "7363",
+            "status": [
+                "Trusted"
+            ],
+            "addedDate": "2024-12-29"
+        },
+        {
+            "title": "KaOsKrew",
+            "description": "Veteran rippers who, over the past two decades, have consistently created rips and repacks.",
+            "url": "https://hydralinks.pages.dev/sources/kaoskrew.json",
+            "gamesCount": "3430",
+            "status": [
+                "Trusted"
+            ],
+            "addedDate": "2024-12-29"
+        },
+        {
+            "title": "Online-Fix",
+            "description": "Grants online solutions to play multiplayer in specific games with others.",
+            "url": "https://hydralinks.pages.dev/sources/onlinefix.json",
+            "gamesCount": "2104",
+            "status": [
+                "Trusted"
+            ],
+            "addedDate": "2024-12-29"
+        },
+        {
+            "title": "Tiny-Repacks",
+            "description": "",
+            "url": "https://hydralinks.pages.dev/sources/tinyrepacks.json",
+            "gamesCount": "75",
+            "status": [
+                "Abandoned",
+                "Trusted"
+            ],
+            "addedDate": "2024-12-29"
+        },
+        {
+            "title": "ByXatab",
+            "description": "Esteemed within the realm of pirated video games, this site stands out as a prominent figure.",
+            "url": "https://hydralinks.pages.dev/sources/xatab.json",
+            "gamesCount": "10755",
+            "status": [
+                "Trusted"
+            ],
+            "addedDate": "2024-12-29"
+        },
+        {
+            "title": "RuTracker | All Categories",
+            "description": "The source created by Kekitu, for Hydra Launcher.",
+            "url": "https://raw.githubusercontent.com/KekitU/rutracker-hydra-links/main/all_categories.json",
+            "gamesCount": "39098",
+            "status": [
+                "Abandoned",
+                "Safe For Use"
+            ],
+            "addedDate": "2024-12-30"
+        },
+        {
+            "title": "David Kazumi",
+            "description": "David Kazumi's source, for Hydra Launcher. Well known across the Hydra Launcher community server.",
+            "url": "https://davidkazumi-github-io.pages.dev/fontekazumi.json",
+            "gamesCount": "1562",
+            "status": [
+                "Safe For Use"
+            ],
+            "addedDate": "2024-12-30"
+        },
+        {
+            "title": "HydraSources(RUSSIAN)",
+            "description": "Source that was created by the russian guy called HydraSources, updating almost weekly. If you are a russian user, this is the source you should use.",
+            "url": "https://hydrasources.su/hydra.json",
+            "gamesCount": "860",
+            "status": [
+                "Safe For Use"
+            ],
+            "addedDate": "2024-12-30"
+        },
+        {
+            "title": "Shisuy's Source",
+            "description": "The source are getting games from the Repack-Games.com. Ensures fast and reliable downloads.",
+            "url": "https://raw.githubusercontent.com/Shisuiicaro/source/refs/heads/main/shisuyssource.json",
+            "gamesCount": "25627",
+            "status": [
+                "Abandoned",
+                "Safe For Use"
+            ],
+            "addedDate": "2024-12-30"
+        },
+        {
+            "title": "Free GOG",
+            "description": "Delivering DRM-free games that have undergone thorough vetting before their release.",
+            "url": "https://hydralinks.pages.dev/sources/gog.json",
+            "gamesCount": "6554",
+            "status": [
+                "Trusted"
+            ],
+            "addedDate": "2024-12-29"
+        },
+        {
+            "title": "Wkeynhk Source",
+            "description": "Automatically updated source containing games from sites: RuTracker and Rutor",
+            "url": "https://raw.githubusercontent.com/Wkeynhk/Rutor/refs/heads/main/rutor.json",
+            "gamesCount": "62880",
+            "status": [
+                "Safe For Use"
+            ],
+            "addedDate": "2024-12-30"
+        },
+        {
+            "title": "LinuxRulez!",
+            "description": "Repacks for Linuxoids; GNU/Linux Games; Linux P2P Games",
+            "url": "https://torrents.starserv.net/torrents/sources/torrminatorr_linuxrule",
+            "gamesCount": "2915",
+            "status": [
+                "Abandoned",
+                "Use At Your Own Risk"
+            ],
+            "addedDate": "2025-02-18"
+        },
+        {
+            "title": "Erotorrent.ru by sodalite",
+            "description": "russian torrent tracker that contains many NSFW torrent games",
+            "url": "https://raw.githubusercontent.com/s0d4lite52spb/sodalite-hydralinks/refs/heads/main/erotorrent.ru_list.json",
+            "gamesCount": "4554",
+            "status": [
+                "Abandoned",
+                "Safe For Use",
+                "NSFW"
+            ],
+            "addedDate": "2025-05-01"
+        },
+        {
+            "title": "TapochekNet | Windows, Linux, Mac games",
+            "description": "Source that contains many games from the TapochekNet website. Especially R.G. Mechanics",
+            "url": "https://hydra.ramus.cc/sources/tapochek.json",
+            "gamesCount": "14713",
+            "status": [
+                "Abandoned",
+                "Safe For Use"
+            ],
+            "addedDate": "2025-05-27"
+        },
+        {
+            "title": "RuTracker | Linux only",
+            "description": "Automatically updated source from Wkeynhk containing games for Linux from the RuTracker site.",
+            "url": "https://raw.githubusercontent.com/Wkeynhk/RuTracker-Linux/refs/heads/main/rutrackerlinux.json",
+            "gamesCount": "3619",
+            "status": [
+                "Safe For Use"
+            ],
+            "addedDate": "2025-05-28"
+        },
+        {
+            "title": "GGVV Source | Linux only",
+            "description": "gog linux games",
+            "url": "https://ggvv13.github.io/Linux-Games.json",
+            "gamesCount": "990",
+            "status": [
+                "Abandoned",
+                "Use At Your Own Risk"
+            ],
+            "addedDate": "2025-05-29"
+        },
+        {
+            "title": "HydraSources.su | nnmclub",
+            "description": "Games from the russian tracker nnmclub",
+            "url": "https://hydrasources.su/nnmclub.json",
+            "gamesCount": "10010",
+            "status": [
+                "Safe For Use"
+            ],
+            "addedDate": "2025-05-29"
+        },
+        {
+            "title": "HydraSources | FreeTp.Org",
+            "description": "This source contains games with online fixes from the FreeTP website for Hydra Launcher",
+            "url": "https://hydrasources.su/freetp_games.json",
+            "gamesCount": "2273",
+            "status": [
+                "Safe For Use"
+            ],
+            "addedDate": "2025-05-30"
+        },
+        {
+            "title": "Trash-xrl source",
+            "description": "This source contains games with online fixes but downloads through GoFile.",
+            "url": "https://trash-xrl.github.io/Fonte%20teste.json",
+            "gamesCount": "165",
+            "status": [
+                "Abandoned",
+                "Safe For Use"
+            ],
+            "addedDate": "2025-06-04"
+        },
+        {
+            "title": "Gestapo's Source",
+            "description": "Its a source for some Chilla's Art games that aren't on other sources",
+            "url": "https://raw.githubusercontent.com/ewx12344/Gestapo-Source/refs/heads/main/gestaposource.json",
+            "gamesCount": "22",
+            "status": [
+                "Abandoned",
+                "Use At Your Own Risk"
+            ],
+            "addedDate": "2025-06-08"
+        },
+        {
+            "title": "Bumyy Software",
+            "description": "The source that contains software from Bumyy",
+            "url": "https://bumyy32.github.io/bumyysoftware.json",
+            "gamesCount": "12",
+            "status": [
+                "Abandoned",
+                "Safe For Use",
+                "Software"
+            ],
+            "addedDate": "2025-07-03"
+        },
+        {
+            "title": "Achievement HUB",
+            "description": "Fonte de downloads de jogos com suporte a conquistas feita para o Hydra Launcher.",
+            "url": "https://achievement-hub.netlify.app/achievement.json",
+            "gamesCount": "74",
+            "status": [
+                "Abandoned",
+                "Use At Your Own Risk"
+            ],
+            "addedDate": "2025-07-08"
+        },
+        {
+            "title": "VX VULGO",
+            "description": "fonte de jogos e alguns apps como wallpaper engine etc muito focada em go file espero que curtem a fonte",
+            "url": "https://vxvulgooficial.github.io/vxvulgooficial/vxvulgo.json",
+            "gamesCount": "1585",
+            "status": [
+                "Abandoned",
+                "Use At Your Own Risk"
+            ],
+            "addedDate": "2025-07-08"
+        },
+        {
+            "title": "Warph Collection (GOG) (Direct/Torrent)",
+            "description": "GOG games source by Warph for Hydra Launcher, based on data from gog-games.to.",
+            "url": "https://wpnnt.github.io/sources/warph_collection.json",
+            "gamesCount": "3468",
+            "status": [
+                "Abandoned",
+                "Use At Your Own Risk"
+            ],
+            "addedDate": "2025-07-10"
+        },
+        {
+            "title": "Pub's Lounge | Offline Activation",
+            "description": "Clean game files for Offline Activation. Partnered with Hydra Community Discord server.",
+            "url": "https://konthe1.github.io/DenuvoPubSource.json",
+            "gamesCount": "99",
+            "status": [
+                "Abandoned",
+                "Safe For Use"
+            ],
+            "addedDate": "2025-07-15"
+        },
+        {
+            "title": "Nexus",
+            "description": "Pre-installed games",
+            "url": "https://nexusbuildcompany.github.io/nexus.json",
+            "gamesCount": "4404",
+            "status": [
+                "Abandoned",
+                "Use At Your Own Risk"
+            ],
+            "addedDate": "2025-08-04"
+        },
+        {
+            "title": "IrisHub",
+            "description": "IrisHub provides a unified source, aggregating multiple game sources into a single JSON file.",
+            "url": "https://raw.githubusercontent.com/irisihrz/json/refs/heads/main/irishub.json",
+            "gamesCount": "72288",
+            "status": [
+                "Abandoned",
+                "Use At Your Own Risk"
+            ],
+            "addedDate": "2025-08-04"
+        },
+        {
+            "title": "SteamRip | Made by Vinikjkkj",
+            "description": "This source and other sources from this author have auto update everyday.",
+            "url": "https://raw.githubusercontent.com/vinikjkkj/game-links-collection/refs/heads/master/jsons/steamrip.json",
+            "gamesCount": "3987",
+            "status": [
+                "Use At Your Own Risk"
+            ],
+            "addedDate": "2025-08-04"
+        },
+        {
+            "title": "FitGirl | Made by Vinikjkkj",
+            "description": "This source and other sources from this author have auto update everyday.",
+            "url": "https://raw.githubusercontent.com/vinikjkkj/game-links-collection/refs/heads/master/jsons/fitgirl.json",
+            "gamesCount": "7238",
+            "status": [
+                "Use At Your Own Risk"
+            ],
+            "addedDate": "2025-08-04"
+        },
+        {
+            "title": "SteamGG | by Wkeynhk",
+            "description": "A source from Wkeynhk with pre-installed games from the SteamGG site",
+            "url": "https://raw.githubusercontent.com/Wkeynhk/Rutor/refs/heads/main/steamgg.json",
+            "gamesCount": "5822",
+            "status": [
+                "Safe For Use"
+            ],
+            "addedDate": "2025-08-15"
+        },
+        {
+            "title": "Skidrow (By Merabet4mine)",
+            "description": "Contains games from skidrow. Updating daily to weekly.",
+            "url": "https://raw.githubusercontent.com/Merabet4mine/merabet4mine.github.io/refs/heads/master/assets/skidrow.json",
+            "gamesCount": "92522",
+            "status": [
+                "Abandoned",
+                "Use At Your Own Risk"
+            ],
+            "addedDate": "2025-09-23"
+        },
+        {
+            "title": "Skidrow & Reloaded (By Altansar69)",
+            "description": "Scrap of all Skidrow & Reloaded website.",
+            "url": "https://raw.githubusercontent.com/Altansar69/Hydra-Library/refs/heads/main/hydra-skidrowreloaded/skidrow_cleaned.json",
+            "gamesCount": "110000",
+            "status": [
+                "Abandoned",
+                "Use At Your Own Risk"
+            ],
+            "addedDate": "2025-09-23"
+        },
+        {
+            "title": "GamesTorrents (By Altansar69)",
+            "description": "Scrap of all GamesTorrents website.",
+            "url": "https://raw.githubusercontent.com/Altansar69/Hydra-Library/refs/heads/main/hydra-gamestorrents/gamestorrents.json",
+            "gamesCount": "11000",
+            "status": [
+                "Abandoned",
+                "Use At Your Own Risk"
+            ],
+            "addedDate": "2025-09-23"
+        },
+        {
+            "title": "World of PC Games (By Smealm)",
+            "description": "World of PC Games is a site that hosts links to preinstalled games",
+            "url": "https://raw.githubusercontent.com/Smealm/hydra-launcher-stuff/refs/heads/main/hydra%20sources/FMHY/world%20of%20pc%20games/worldofpcgames.json",
+            "gamesCount": "10514",
+            "status": [
+                "Use At Your Own Risk"
+            ],
+            "addedDate": "2025-10-21"
+        },
+        {
+            "title": "Steam Underground (By Smealm)",
+            "description": "Steam Underground, a starred source on FMHY for preinstalled games.",
+            "url": "https://raw.githubusercontent.com/Smealm/hydra-launcher-stuff/refs/heads/main/hydra%20sources/FMHY/steam%20undergound/steamunderground.json",
+            "gamesCount": "1859",
+            "status": [
+                "Use At Your Own Risk"
+            ],
+            "addedDate": "2025-10-21"
+        },
+        {
+            "title": "GameDrive (By BITO21)",
+            "description": "Scrapes all games from GameDrive profile on 1337x.",
+            "url": "https://raw.githubusercontent.com/BITO21/BITO_sources/refs/heads/master/GameDrive.json",
+            "gamesCount": "195",
+            "status": [
+                "Use At Your Own Risk"
+            ],
+            "addedDate": "2025-11-05"
+        },
+        {
+            "title": "arSS (By alllibrary-web)",
+            "description": "Collection of games from arSS and other authors",
+            "url": "https://raw.githubusercontent.com/alllibrary-web/arSS/refs/heads/main/arSS%20for%20Hydra.json",
+            "gamesCount": "343",
+            "status": [
+                "Use At Your Own Risk"
+            ],
+            "addedDate": "2025-11-05"
+        }
+    ]
+}
